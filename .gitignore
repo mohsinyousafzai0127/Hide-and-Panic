@@ -1,0 +1,61 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Recovery and crash files
+/[Aa]ssets/_Recovery/
+sysinfo.txt
+crashlytics-build.properties
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# IDE and solution files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Third-party assets that may not be redistributed (see README)
+/Assets/Audio/*.wav
+/Assets/Audio/*.mp3
+/Assets/Models/Characters/*.fbx
+/Assets/Textures/Remy_*.png
+/Assets/Textures/whiteclown_*.png
+/Assets/Textures/TEX_WALL.png
+/Assets/Textures/TEX_FLOOR.jpg
